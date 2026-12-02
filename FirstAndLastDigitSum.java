@@ -1,18 +1,15 @@
 import java.util.Scanner;
 
-/*
- * Lab 2 - Task 4
- * Calculating sum of first and last digit with a custom function.
- */
-public class Lab2Task4 {
 
-    // Helper method to extract and sum digits
+public class FirstAndLastDigitSum {
+
+    
     public static int getFirstAndLastSum(int num) {
-        num = Math.abs(num); // handle negatives like -145
+        num = Math.abs(num); 
 
         int lastDigit = num % 10;
 
-        // Keep dividing until single digit left
+       
         int firstDigit = num;
         while (firstDigit >= 10) {
             firstDigit /= 10;
